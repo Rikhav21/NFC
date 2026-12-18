@@ -1,11 +1,11 @@
 # NFC
 ## About
-This is a NFC card, that is standard size at around 2x3.5 inches, so it can fit in wallets or card holders. It has 2 LEDs so that it fits inside of the silkscreen art, while also filling it up. I also added filleted edges, so that it is easier to fidget with, could PCB corners are pretty sharp. 
+This is an NFC card, that is around the same size a business card, so that it can still fit in wallets in card holders. The edges are also filleted so that it is better to fidget with, because PCB corners are sharp. The design has two LEDs on the board so that it fits well with the silkscreen. Additionally, the idea was that 
 
 ## BOM
-Ordering from JLCPCB, the total came to around 17 dollars for two assembled boards. The majority cost is for assembly, as the board itself and shipping totals to 5 dollars, and the components themselves total to about 2 dollars.
+The total cost comes up to about 17 dollars. 2 dollars goes towards the cost of the PCB, and around 2 dollars for components as well. For me shipping was around 3.5 dollars, and the rest of the costs was for the assembly, so if you soldered by hand, it would likely be significantly cheaper.
 
-## Imgs
-![](pcb.png)
-![](sch.png)
+##Images
+![](pcb/png)
+![](schem.png)
 ![](3d.png)
