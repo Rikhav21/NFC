@@ -8,6 +8,6 @@ The total cost comes up to about 17 dollars. 2 dollars goes towards the cost of 
 ## Images
 ![](imgs/pcb.png)
 
-![](imgs/schem.png)
+![](imgs/sch.png)
 
-![](img/3d.png)
+![](imgs/3d.png)
